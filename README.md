@@ -1,5 +1,6 @@
+
 <h1 align="center">Vinícius Martins Cota</h1>
-<h3 align="center">💻 Desenvolvedor Backend • PHP • Java • MySQL • PL/SQL • SQL Server</h3>
+<h3 align="center">💻 Desenvolvedor Back-end • PHP • Java • Spring • C# • .NET</h3>
 
 <p align="center">
   <a href="https://github.com/viiniciusdev">
@@ -11,41 +12,56 @@
 </p>
 
 ---
+
 <div align="center">
 
 ## 🚀 Tecnologias que domino
 
 <table>
   <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" /><br>PHP</td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" /><br>Java</td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" /><br>MySQL</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/viiniciusdev/viiniciusdev/main/oracle.png" width="40" /><br>PL/SQL</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/viiniciusdev/viiniciusdev/main/DBeaver.png" width="40" /><br>DBeaver</td>
-    <td align="center"><img src="https://raw.githubusercontent.com/viiniciusdev/viiniciusdev/main/Postgresql.png" width="40" /><br>Postgre</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" /><br>PHP
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" /><br>Java
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" /><br>C#
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" /><br>Spring
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="40" /><br>.NET
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" /><br>SQL Server
+    </td>
   </tr>
 </table>
 
----
-
-##  Sobre mim
-
-- 🧠 Apaixonado por <strong>backend, dados e performance</strong>
-- 🧰 Especialista em <strong>consultas otimizadas e modelagem de dados</strong>
-- 🛠️ Trabalho com <strong>manutenção, criação e documentação de APIs</strong>
-- 📘 Foco em <strong>limpeza de código e clareza estrutural</strong>
-- 📈 Sempre buscando <strong>melhoria contínua e novos desafios</strong>
+</div>
 
 ---
 
-##  Contato
+## 👨‍💻 Sobre mim
+
+Profissional formado em **Análise e Desenvolvimento de Sistemas**, com experiência em programação, suporte técnico e testes de software (QA).
+
+Atuação com análise de código-fonte, correção de erros, consultas SQL e validação de regras de negócio, contribuindo para a manutenção e qualidade dos sistemas.
+
+Possuo conhecimentos em **Java, C#, PHP, Spring e .NET**, além de experiência com SQL Server e versionamento de código utilizando Git.
+
+Busco aprimorar minhas habilidades em desenvolvimento backend, com foco na criação, manutenção e evolução de aplicações.
+
+---
+
+## 📬 Contato
 
 - 📞 (31) 97114-0539
 - 📧 viinicius10qaz@gmail.com
-- 💼 [linkedin.com/in/viníciusmartinscota](https://www.linkedin.com/in/viníciusmartinscota)
+- 💼 [LinkedIn](https://www.linkedin.com/in/viníciusmartinscota)
 
 ---
 
-<p align="center"> Simplicidade, performance e código limpo são minha base.</p>
-
-
+<p align="center">Simplicidade, qualidade e código limpo são minha base.</p>
