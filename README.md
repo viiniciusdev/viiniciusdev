@@ -34,9 +34,9 @@
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="40" /><br>.NET
     </td>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" /><br>SQL Server
-    </td>
+   <td align="center">
+  <img src="./sqlserver.png" width="40" /><br>SQL Server
+</td>
   </tr>
 </table>
 
